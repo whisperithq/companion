@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Download Whisperit Companion</title><link rel="icon" href="icon.png">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f8f8;color:#142e3c;font:16px/1.55 system-ui,sans-serif}main,nav,footer{max-width:850px;margin:auto;padding:28px}nav,footer{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}a{color:#075452;text-underline-offset:4px}nav a:first-child{font-size:21px;text-decoration:none;font-weight:650;letter-spacing:-1px;color:inherit}main{padding-block:clamp(38px,9vh,120px)}h1{font:500 clamp(40px,7vw,72px)/1.06 Georgia,serif;letter-spacing:-.045em;margin:22px 0}p{max-width:560px;color:#425b67}section{margin:34px 0 22px}.cta{display:inline-block;background:#123a40;color:white;text-decoration:none;padding:13px 20px;border-radius:10px;font-weight:550;margin:0 8px 8px 0}.cta:hover{background:#075452}details,footer{font-size:14px}summary{cursor:pointer}footer{border-top:1px solid #ccd9da}img{border-radius:18px}small{display:block;color:#425b67}
+</style>
+<nav><a href="https://whisperit.ai">Whisperit</a><a href="https://github.com/whisperithq/companion/releases">Release notes</a></nav>
+<main><img src="icon.png" alt="" width="78" height="78"><h1>Whisperit Companion</h1>
+<p>Dictate into your apps, record meetings and turn conversations into notes with local AI on your computer.</p>
+<section id="latest"><a class="cta" href="https://github.com/whisperithq/companion/releases">View available downloads</a></section>
+<p>On Mac, open the disk image and drag Companion into Applications. Updates download automatically and install when you quit.</p>
+<details><summary>Try a beta version</summary><p>Beta builds receive preview updates. To return to Stable, install an equal or newer stable version.</p><section id="beta">No beta available yet.</section></details></main>
+<footer><span>© Whisperit SA</span><a href="mailto:support@whisperit.ch">Contact support</a></footer>
+<script>
+for(const channel of ['latest','beta']) for(const suffix of ['-mac','']){
+ const area=document.getElementById(channel);
+ fetch('updates/'+channel+suffix+'.yml').then(r=>r.ok?r.json():null).then(info=>{
+ if(!info)return;
+ const file=info.files.find(x=>x.url.endsWith(suffix?'.dmg':'.exe'));
+ if(!file||!file.url.startsWith('https://github.com/whisperithq/companion/releases/download/'))return;
+ if(!area.dataset.loaded){area.replaceChildren();area.dataset.loaded='true'}
+ const link=document.createElement('a');link.className='cta';link.href=file.url;
+ link.textContent=(suffix?'Download for Mac · Apple silicon':'Download for Windows · x64')+' · '+info.version;
+ area.append(link);
+ if(suffix){const note=document.createElement('small');note.textContent='Requires macOS 14.2 or later.';area.append(note)}
+ }).catch(()=>{});
+}
+</script></html>
