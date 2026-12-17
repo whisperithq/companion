@@ -1,18 +1,18 @@
 {
-  "version": "0.2.16",
+  "version": "0.2.17",
   "files": [
     {
-      "url": "https://github.com/whisperithq/companion/releases/download/v0.2.16/Whisperit-Companion-0.2.16-mac-arm64.zip",
-      "sha512": "2nuERYMaqVpgMZRUHq76McoyYuI9SZmPRLZ2336Q76GrJKTqkDW9dr61AR/ZJju7EdxUDruXD+/EQtIByXonOQ==",
-      "size": 121082265
+      "url": "https://github.com/whisperithq/companion/releases/download/v0.2.17/Whisperit-Companion-0.2.17-mac-arm64.zip",
+      "sha512": "VExHZLWfxKgcQEbQfvYGljl1nPMGiPJCQXE5TnUreYRJlDimgAZ7AkogRhR9f3fK7LKCSd7n8+OFw+BJi4qKRw==",
+      "size": 121091700
     },
     {
-      "url": "https://github.com/whisperithq/companion/releases/download/v0.2.16/Whisperit-Companion-0.2.16-mac-arm64.dmg",
-      "sha512": "bEx+iRi7E01mQoic76GqML1kl6Jts/gfCeO5y3R9+DSGRymQ7cvCvBxO4yqvkur3eUBTTaOpiiYD9YFyx7r9VA==",
-      "size": 124850858
+      "url": "https://github.com/whisperithq/companion/releases/download/v0.2.17/Whisperit-Companion-0.2.17-mac-arm64.dmg",
+      "sha512": "Ny3E4qFcaNGA9Q3mu3BG9HAxrfSpPpKxc/oB/WJhiGG55OISP6mUt8P2lOTQesqXK+KWZK8k/Ex+K6nWyQrA9g==",
+      "size": 124859864
     }
   ],
-  "path": "https://github.com/whisperithq/companion/releases/download/v0.2.16/Whisperit-Companion-0.2.16-mac-arm64.zip",
-  "sha512": "2nuERYMaqVpgMZRUHq76McoyYuI9SZmPRLZ2336Q76GrJKTqkDW9dr61AR/ZJju7EdxUDruXD+/EQtIByXonOQ==",
-  "releaseDate": "2026-12-15T16:40:17.385Z"
+  "path": "https://github.com/whisperithq/companion/releases/download/v0.2.17/Whisperit-Companion-0.2.17-mac-arm64.zip",
+  "sha512": "VExHZLWfxKgcQEbQfvYGljl1nPMGiPJCQXE5TnUreYRJlDimgAZ7AkogRhR9f3fK7LKCSd7n8+OFw+BJi4qKRw==",
+  "releaseDate": "2026-12-17T12:32:10.134Z"
 }
