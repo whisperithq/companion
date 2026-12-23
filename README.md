@@ -7,6 +7,7 @@ Transcription and drafting run on your Mac, even offline.</p>
 
 <p align="center">
   <a href="https://whisperithq.github.io/companion/"><strong>Download for Mac</strong></a> ·
+  <a href="https://whisperithq.github.io/companion/#windows-preview">Windows x64 preview (unsigned)</a> ·
   <a href="https://github.com/whisperithq/companion/releases">Release notes</a> ·
   <a href="README.fr.md">Français</a>
 </p>

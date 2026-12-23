@@ -7,6 +7,7 @@ La transcription et la rédaction se font sur votre Mac, même hors ligne.</p>
 
 <p align="center">
   <a href="https://whisperithq.github.io/companion/"><strong>Télécharger pour Mac</strong></a> ·
+  <a href="https://whisperithq.github.io/companion/#windows-preview">Préversion Windows x64 (non signée)</a> ·
   <a href="https://github.com/whisperithq/companion/releases">Notes de version</a> ·
   <a href="README.md">English</a>
 </p>

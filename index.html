@@ -9,6 +9,12 @@
 <p>Dictate into your apps, record meetings and turn conversations into notes with local AI on your computer.</p>
 <section id="latest"><a class="cta" href="https://github.com/whisperithq/companion/releases">View available downloads</a></section>
 <p>On Mac, open the disk image and drag Companion into Applications. Updates download automatically and install when you quit.</p>
+<section id="windows-preview" aria-labelledby="windows-title">
+<h2 id="windows-title">Windows preview</h2>
+<p id="windows-warning">This installer is unsigned. Windows may show an unknown publisher warning. Updates require a manual download.</p>
+<a class="cta" aria-describedby="windows-warning" href="https://github.com/whisperithq/companion/releases/download/v0.2.18-windows-preview/Whisperit-Companion-0.2.18-win-x64.exe">Download for Windows · x64 · 0.2.18 preview</a>
+<small><a href="https://github.com/whisperithq/companion/releases/tag/v0.2.18-windows-preview">Release notes and SHA-256 checksum</a></small>
+</section>
 <details><summary>Try a beta version</summary><p>Beta builds receive preview updates. To return to Stable, install an equal or newer stable version.</p><section id="beta">No beta available yet.</section></details></main>
 <footer><span>© Whisperit SA</span><a href="mailto:support@whisperit.ch">Contact support</a></footer>
 <script>
@@ -22,6 +28,7 @@ for(const channel of ['latest','beta']) for(const suffix of ['-mac','']){
  const link=document.createElement('a');link.className='cta';link.href=file.url;
  link.textContent=(suffix?'Download for Mac · Apple silicon':'Download for Windows · x64')+' · '+info.version;
  area.append(link);
+ if(!suffix && channel==='latest')document.getElementById('windows-preview').hidden=true;
  if(suffix){const note=document.createElement('small');note.textContent='Requires macOS 14.2 or later.';area.append(note)}
  }).catch(()=>{});
 }
